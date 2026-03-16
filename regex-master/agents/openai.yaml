@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: Regex Master
+  description: Build and explain regex engines in C and OCaml.
+  default_prompt: Help me construct, explain, or implement regular expressions and regex engines in C or OCaml.
